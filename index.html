@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meal Prep Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Meal Prep Planner</h1>
+    <p>Plan your meals for a week or month</p>
+
+    <form id="mealForm">
+        <input type="hidden" id="mealId">
+
+        <input type="text" id="meal_day" placeholder="Day e.g. Monday" required>
+        <input type="text" id="meal_time" placeholder="Meal Time e.g. Breakfast" required>
+        <input type="text" id="meal_name" placeholder="Meal Name" required>
+        <textarea id="ingredients" placeholder="Ingredients" required></textarea>
+        <input type="number" id="calories" placeholder="Calories" required>
+
+        <button type="submit">Save Meal</button>
+    </form>
+
+    <h2>Meal List</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Meal</th>
+                <th>Ingredients</th>
+                <th>Calories</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="mealTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
